@@ -1,0 +1,65 @@
+[
+  {
+    "id": "farm-agent",
+    "name": "FarmAgent",
+    "status": "Running",
+    "autonomyPercent": 85,
+    "lastActionAt": "2024-01-20T08:30:00Z",
+    "confidenceScore": 0.89,
+    "description": "Monitors crop health, soil conditions, and irrigation needs"
+  },
+  {
+    "id": "water-agent",
+    "name": "WaterAgent",
+    "status": "Running",
+    "autonomyPercent": 75,
+    "lastActionAt": "2024-01-20T07:45:00Z",
+    "confidenceScore": 0.92,
+    "description": "Manages water distribution and pump maintenance"
+  },
+  {
+    "id": "power-agent",
+    "name": "PowerAgent",
+    "status": "Paused",
+    "autonomyPercent": 60,
+    "lastActionAt": "2024-01-19T16:20:00Z",
+    "confidenceScore": 0.85,
+    "description": "Handles power grid notifications and outage management"
+  },
+  {
+    "id": "welfare-agent",
+    "name": "WelfareAgent",
+    "status": "Running",
+    "autonomyPercent": 70,
+    "lastActionAt": "2024-01-20T10:00:00Z",
+    "confidenceScore": 0.78,
+    "description": "Tracks welfare schemes and benefit distributions"
+  },
+  {
+    "id": "market-agent",
+    "name": "MarketAgent",
+    "status": "Running",
+    "autonomyPercent": 90,
+    "lastActionAt": "2024-01-20T06:00:00Z",
+    "confidenceScore": 0.91,
+    "description": "Monitors crop prices and market opportunities"
+  },
+  {
+    "id": "education-agent",
+    "name": "EducationAgent",
+    "status": "Running",
+    "autonomyPercent": 65,
+    "lastActionAt": "2024-01-20T12:15:00Z",
+    "confidenceScore": 0.87,
+    "description": "Tracks student attendance and identifies dropout risks"
+  },
+  {
+    "id": "coordinator",
+    "name": "Coordinator",
+    "status": "Running",
+    "autonomyPercent": 95,
+    "lastActionAt": "2024-01-20T12:30:00Z",
+    "confidenceScore": 0.94,
+    "description": "Orchestrates multi-agent decisions and resolves conflicts"
+  }
+]

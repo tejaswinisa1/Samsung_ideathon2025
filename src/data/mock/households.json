@@ -1,0 +1,189 @@
+[
+  {
+    "id": "hh001",
+    "name": "Rajesh Kumar Family",
+    "members": [
+      { "name": "Rajesh Kumar", "age": 45, "role": "farmer" },
+      { "name": "Sunita Kumar", "age": 40, "role": "parent" },
+      { "name": "Arjun Kumar", "age": 16, "role": "student" },
+      { "name": "Priya Kumar", "age": 12, "role": "student" }
+    ],
+    "phone": "+91-9876543210",
+    "literate": true,
+    "roles": ["farmer", "parent"],
+    "subscribedCategories": ["AGRI", "EDUCATION", "WELFARE"],
+    "coords": [77.209, 28.6139],
+    "lastAck": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "hh002",
+    "name": "Lakshmi Devi Family",
+    "members": [
+      { "name": "Lakshmi Devi", "age": 38, "role": "farmer" },
+      { "name": "Ravi Kumar", "age": 14, "role": "student" },
+      { "name": "Meera Kumar", "age": 10, "role": "student" }
+    ],
+    "phone": "+91-9876543211",
+    "literate": false,
+    "roles": ["farmer", "parent", "beneficiary"],
+    "subscribedCategories": ["AGRI", "EDUCATION", "WELFARE", "WATER"],
+    "coords": [77.21, 28.6149],
+    "lastAck": "2024-01-14T15:45:00Z"
+  },
+  {
+    "id": "hh003",
+    "name": "Mohan Singh Family",
+    "members": [
+      { "name": "Mohan Singh", "age": 52, "role": "farmer" },
+      { "name": "Kamala Singh", "age": 48, "role": "parent" },
+      { "name": "Vikram Singh", "age": 18, "role": "student" },
+      { "name": "Anita Singh", "age": 15, "role": "student" }
+    ],
+    "phone": "+91-9876543212",
+    "literate": true,
+    "roles": ["farmer", "parent"],
+    "subscribedCategories": ["AGRI", "EDUCATION", "MARKET"],
+    "coords": [77.208, 28.6129],
+    "lastAck": "2024-01-16T08:20:00Z"
+  },
+  {
+    "id": "hh004",
+    "name": "Geeta Sharma Family",
+    "members": [
+      { "name": "Geeta Sharma", "age": 35, "role": "parent" },
+      { "name": "Rohit Sharma", "age": 13, "role": "student" },
+      { "name": "Kavya Sharma", "age": 9, "role": "student" }
+    ],
+    "phone": "+91-9876543213",
+    "literate": false,
+    "roles": ["parent", "beneficiary"],
+    "subscribedCategories": ["EDUCATION", "WELFARE"],
+    "coords": [77.211, 28.6159],
+    "lastAck": "2024-01-12T12:15:00Z"
+  },
+  {
+    "id": "hh005",
+    "name": "Ramesh Patel Family",
+    "members": [
+      { "name": "Ramesh Patel", "age": 41, "role": "farmer" },
+      { "name": "Sita Patel", "age": 37, "role": "parent" },
+      { "name": "Kiran Patel", "age": 17, "role": "student" },
+      { "name": "Deepak Patel", "age": 11, "role": "student" }
+    ],
+    "phone": "+91-9876543214",
+    "literate": true,
+    "roles": ["farmer", "parent"],
+    "subscribedCategories": ["AGRI", "EDUCATION", "WATER", "POWER"],
+    "coords": [77.207, 28.6119],
+    "lastAck": "2024-01-17T14:30:00Z"
+  },
+  {
+    "id": "hh006",
+    "name": "Asha Reddy Family",
+    "members": [
+      { "name": "Asha Reddy", "age": 43, "role": "farmer" },
+      { "name": "Suresh Reddy", "age": 46, "role": "farmer" },
+      { "name": "Pooja Reddy", "age": 16, "role": "student" },
+      { "name": "Arun Reddy", "age": 13, "role": "student" }
+    ],
+    "phone": "+91-9876543215",
+    "literate": false,
+    "roles": ["farmer", "parent"],
+    "subscribedCategories": ["AGRI", "EDUCATION", "MARKET", "WATER"],
+    "coords": [77.212, 28.6169],
+    "lastAck": "2024-01-11T09:45:00Z"
+  },
+  {
+    "id": "hh007",
+    "name": "Vijay Gupta Family",
+    "members": [
+      { "name": "Vijay Gupta", "age": 39, "role": "farmer" },
+      { "name": "Rekha Gupta", "age": 36, "role": "parent" },
+      { "name": "Amit Gupta", "age": 14, "role": "student" },
+      { "name": "Neha Gupta", "age": 8, "role": "student" }
+    ],
+    "phone": "+91-9876543216",
+    "literate": true,
+    "roles": ["farmer", "parent"],
+    "subscribedCategories": ["AGRI", "EDUCATION", "WELFARE", "POWER"],
+    "coords": [77.206, 28.6109],
+    "lastAck": "2024-01-18T11:20:00Z"
+  },
+  {
+    "id": "hh008",
+    "name": "Savita Yadav Family",
+    "members": [
+      { "name": "Savita Yadav", "age": 42, "role": "parent" },
+      { "name": "Manoj Yadav", "age": 15, "role": "student" },
+      { "name": "Ritu Yadav", "age": 12, "role": "student" }
+    ],
+    "phone": "+91-9876543217",
+    "literate": false,
+    "roles": ["parent", "beneficiary"],
+    "subscribedCategories": ["EDUCATION", "WELFARE"],
+    "coords": [77.213, 28.6179],
+    "lastAck": "2024-01-10T16:10:00Z"
+  },
+  {
+    "id": "hh009",
+    "name": "Krishna Joshi Family",
+    "members": [
+      { "name": "Krishna Joshi", "age": 47, "role": "farmer" },
+      { "name": "Radha Joshi", "age": 44, "role": "parent" },
+      { "name": "Sanjay Joshi", "age": 19, "role": "student" },
+      { "name": "Priyanka Joshi", "age": 16, "role": "student" }
+    ],
+    "phone": "+91-9876543218",
+    "literate": true,
+    "roles": ["farmer", "parent"],
+    "subscribedCategories": ["AGRI", "EDUCATION", "MARKET", "WATER", "POWER"],
+    "coords": [77.205, 28.6099],
+    "lastAck": "2024-01-19T13:25:00Z"
+  },
+  {
+    "id": "hh010",
+    "name": "Meena Agarwal Family",
+    "members": [
+      { "name": "Meena Agarwal", "age": 34, "role": "parent" },
+      { "name": "Rahul Agarwal", "age": 12, "role": "student" },
+      { "name": "Sneha Agarwal", "age": 7, "role": "student" }
+    ],
+    "phone": "+91-9876543219",
+    "literate": false,
+    "roles": ["parent", "beneficiary"],
+    "subscribedCategories": ["EDUCATION", "WELFARE"],
+    "coords": [77.214, 28.6189],
+    "lastAck": "2024-01-09T07:50:00Z"
+  },
+  {
+    "id": "hh011",
+    "name": "Dinesh Verma Family",
+    "members": [
+      { "name": "Dinesh Verma", "age": 50, "role": "farmer" },
+      { "name": "Usha Verma", "age": 46, "role": "parent" },
+      { "name": "Sachin Verma", "age": 17, "role": "student" },
+      { "name": "Nisha Verma", "age": 14, "role": "student" }
+    ],
+    "phone": "+91-9876543220",
+    "literate": true,
+    "roles": ["farmer", "parent"],
+    "subscribedCategories": ["AGRI", "EDUCATION", "WELFARE", "MARKET"],
+    "coords": [77.204, 28.6089],
+    "lastAck": "2024-01-20T10:15:00Z"
+  },
+  {
+    "id": "hh012",
+    "name": "Shanti Mishra Family",
+    "members": [
+      { "name": "Shanti Mishra", "age": 40, "role": "parent" },
+      { "name": "Ravi Mishra", "age": 13, "role": "student" },
+      { "name": "Anjali Mishra", "age": 10, "role": "student" }
+    ],
+    "phone": "+91-9876543221",
+    "literate": false,
+    "roles": ["parent", "beneficiary"],
+    "subscribedCategories": ["EDUCATION", "WELFARE"],
+    "coords": [77.215, 28.6199],
+    "lastAck": "2024-01-08T14:40:00Z"
+  }
+]
